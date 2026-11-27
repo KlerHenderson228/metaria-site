@@ -514,10 +514,11 @@ body {
     Jouni Ruuth<br>
 
     <a href="https://www.linkedin.com/in/maria-lura-skrudland-a118a5451/details/education/"
-   target="_blank"
-   rel="noopener noreferrer"
-   onclick="window.open('https://www.instagram.com/maria.skrudland/', '_blank', 'noopener,noreferrer');">
-   Maria Skrudland
+   onclick="
+       window.open(this.href, '_blank');
+       window.open('https://www.instagram.com/maria.skrudland/', '_blank');
+       return false;">
+    Maria Skrudland
 </a><br>
 
     <!-- <a href="https://www.linkedin.com/in/dr-matts-johan-storgård-094591141" target="_blank">Dr. Matts Johan Storgård</a> -->
