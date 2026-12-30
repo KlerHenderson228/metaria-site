@@ -862,6 +862,24 @@ body {
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 
+			<script>
+window.addEventListener("load", function () {
+  if (window.location.hash === "#contact") {
+    setTimeout(function () {
+      const contact = document.getElementById("contact");
+
+      if (contact) {
+        window.scrollTo({
+          top: contact.getBoundingClientRect().top +
+               window.scrollY - 80,
+          behavior: "instant"
+        });
+      }
+    }, 700);
+  }
+});
+</script>
+
 
  <script>			// عناصر
 const track = document.getElementById("servicesTrack");
